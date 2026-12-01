@@ -8,7 +8,7 @@
   <title>Avinash S — AI Platforms &amp; Infrastructure</title>
   <link rel="icon" href="dist/assets/tpw.svg" type="image/svg+xml">
   <script>try{const t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="portfolio.css?v=4">
+  <link rel="stylesheet" href="portfolio.css?v=5">
   <script src="portfolio.js" defer></script>
 </head>
 <body id="top">
@@ -18,7 +18,7 @@
       <a class="brand" href="#top" aria-label="Avinash S, home"><span class="brand-mark">a<span>.</span></span><span>kingaiva<span class="brand-slash"> / engineer</span></span></a>
       <nav aria-label="Main navigation">
         <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Work</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -34,11 +34,10 @@
         <p class="availability"><strong>Seeking Summer 2027 internships</strong><br>Pittsburgh, PA · Open to relocation across the US</p>
         <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="text-link" href="#contact">Get in touch</a></div>
       </div>
-      <div class="hero-visual">
-        <div class="portrait-frame"><div class="portrait-crop"><img src="dist/assets/fixed_img/avinash-cmu.jpg" alt="Avinash S at Carnegie Mellon University"></div><span class="portrait-index">AVINASH S / CARNEGIE MELLON</span></div>
-        <div class="visual-caption"><span>BASED IN PITTSBURGH, PA</span><span>40.44° N / 79.99° W</span></div>
-      </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span></div>
+      <figure class="hero-visual">
+        <div class="portrait-frame"><div class="portrait-crop"><img src="dist/assets/fixed_img/avinash-cmu.jpg" alt="Avinash S at Carnegie Mellon University"></div></div>
+        <figcaption class="visual-caption">Graduate student at Carnegie Mellon University</figcaption>
+      </figure>
     </section>
 
     <section class="section experience-section" id="experience" aria-labelledby="experience-title">
@@ -82,15 +81,33 @@
             <div class="tags"><span>PYTHON</span><span>K3S</span><span>HELM</span><span>GEMINI API</span></div>
             <div class="project-links"><a href="https://github.com/tekpeek/stockflow">View StockFlow source</a></div>
           </div>
-          <div class="featured-art"><div class="art-grid"></div><img src="dist/assets/fixed_img/stockflow.png" alt="StockFlow project graphic" loading="lazy"><span class="art-label">SYSTEM / STOCKFLOW</span></div>
+          <figure class="system-diagram" aria-labelledby="stockflow-diagram-title">
+            <figcaption>
+              <p class="project-type" id="stockflow-diagram-title">STOCKFLOW / DATA FLOW</p>
+              <p>Separate services, from ingestion to analysis.</p>
+            </figcaption>
+            <ol class="flow-steps">
+              <li><div class="flow-node"><span class="node-label">Inputs</span><strong>Market feeds &amp; financial news</strong></div></li>
+              <li><div class="flow-node"><span class="node-label">Ingestion</span><strong>Python data services</strong></div></li>
+              <li>
+                <div class="flow-branches">
+                  <div class="flow-node"><span class="node-label">Analysis</span><strong>Technical indicators</strong></div>
+                  <div class="flow-node"><span class="node-label">Analysis</span><strong>News sentiment</strong><span class="node-detail">Gemini API</span></div>
+                </div>
+              </li>
+              <li><div class="flow-node flow-output"><span class="node-label">Results</span><strong>Indicator values &amp; sentiment scores</strong></div></li>
+            </ol>
+            <p class="diagram-caption">Containerized services · K3s · Helm</p>
+          </figure>
         </article>
         <div class="selected-projects">
           <article class="project-summary" aria-labelledby="kubesnap-title">
-            <p class="project-type">INFRASTRUCTURE / DIAGNOSTICS</p>
-            <h3 id="kubesnap-title">Kubesnap</h3>
-            <p>Ephemeral pods can take useful debugging context with them. I built a Python service that captures Kubernetes resource state and logs, then archives point-in-time snapshots to object storage for later investigation.</p>
-            <div class="tags"><span>PYTHON</span><span>KUBERNETES API</span><span>OBJECT STORAGE</span></div>
-            <a class="text-link" href="https://github.com/tekpeek/kubesnap">View Kubesnap source</a>
+            <div><p class="project-type">INFRASTRUCTURE / DIAGNOSTICS</p><h3 id="kubesnap-title">Kubesnap</h3></div>
+            <div class="project-body">
+              <p>Ephemeral pods can take useful debugging context with them. I built a Python service that captures Kubernetes resource state and logs, then archives point-in-time snapshots to object storage for later investigation.</p>
+              <div class="tags"><span>PYTHON</span><span>KUBERNETES API</span><span>OBJECT STORAGE</span></div>
+              <a class="text-link" href="https://github.com/tekpeek/kubesnap">View Kubesnap source</a>
+            </div>
           </article>
         </div>
         <a class="all-link" href="https://github.com/AvinashSubhash">Explore earlier projects on GitHub</a>
@@ -114,7 +131,7 @@
       <div class="wrap">
         <div class="section-top">
           <div><p class="eyebrow">AT CARNEGIE MELLON</p><h2 id="education-title">Systems meet AI<span class="accent">.</span></h2></div>
-          <p>MS in AI Engineering–Information Security<br>August 2026–December 2027<br>Expected completion: December 2027</p>
+          <p>MS in AI Engineering–Information Security<br>Started August 2026<br>Expected completion: December 2027</p>
         </div>
         <div class="coursework-grid">
           <article class="project-summary" aria-labelledby="sql-title">
@@ -139,7 +156,7 @@
       <div class="wrap section-grid">
         <div class="section-heading"><p class="eyebrow">ABOUT &amp; BEYOND THE CODE</p><h2 id="about-title">Curiosity, meet<br>engineering<span class="accent">.</span></h2></div>
         <div class="about-copy">
-          <p class="lead">I enjoy understanding how things work—and building them to work better.</p>
+          <p class="lead">I enjoy understanding how things work, and building them to work better.</p>
           <p>At Oracle, that meant improving release pipelines and turning operational procedures into software. At CMU, I’m exploring how the same systems thinking applies to AI platforms, dependable tooling, and information security.</p>
           <p>Through Google Developer Student Club workshops, I led hands-on Linux, Git, Python, and machine learning sessions for 100+ students. I enjoy making technical ideas easier to put into practice.</p>
           <div class="writing-links" id="writing">
