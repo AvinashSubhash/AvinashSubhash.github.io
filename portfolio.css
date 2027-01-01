@@ -162,3 +162,20 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
   .flow-node{padding:.75rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Hybrid cluster topology uses readable HTML in both wide and narrow layouts. */
+.homelab-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:3rem;align-items:start}
+.homelab-copy p{color:var(--muted)}
+.homelab-copy .homelab-consideration{font-size:.9375rem}
+.homelab-copy .tags{margin-bottom:0}
+.homelab-diagram{margin:0;padding:clamp(1.5rem,3vw,2.5rem);border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.homelab-diagram figcaption .project-type{color:var(--accent);margin:0 0 .75rem}
+.homelab-diagram figcaption>p:last-child{color:var(--muted);margin-bottom:1.5rem}
+.homelab-topology{display:grid;grid-template-columns:minmax(0,1fr) minmax(6rem,.7fr) minmax(0,1fr);align-items:center}
+.homelab-node{height:100%;padding:1rem;background:var(--bg);border:1px solid var(--line);border-radius:4px}
+.homelab-node strong{display:block;font-size:1rem;line-height:1.5;font-weight:600}
+.homelab-connection{text-align:center;color:var(--accent);font-size:.875rem;font-weight:600;line-height:1.4}
+.homelab-connection:before,.homelab-connection:after{content:"";display:block;height:1px;background:var(--accent);margin:.5rem 0}
+.homelab-connection small{display:block;color:var(--muted);font-size:.75rem;font-weight:400}
+@media(max-width:800px){.homelab-layout{grid-template-columns:minmax(0,1fr);gap:2rem}}
+@media(max-width:520px){.homelab-topology{grid-template-columns:minmax(0,1fr)}.homelab-connection:before,.homelab-connection:after{width:1px;height:1rem;margin:0 auto}}

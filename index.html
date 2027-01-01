@@ -8,7 +8,7 @@
   <title>Avinash S — AI Platforms &amp; Infrastructure</title>
   <link rel="icon" href="dist/assets/tpw.svg" type="image/svg+xml">
   <script>try{const t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="portfolio.css?v=5">
+  <link rel="stylesheet" href="portfolio.css?v=6">
   <script src="portfolio.js" defer></script>
 </head>
 <body id="top">
@@ -111,6 +111,34 @@
           </article>
         </div>
         <a class="all-link" href="https://github.com/AvinashSubhash">Explore earlier projects on GitHub</a>
+      </div>
+    </section>
+
+    <section class="section homelab-section" id="homelab" aria-labelledby="homelab-title">
+      <div class="wrap">
+        <div class="section-top">
+          <div><p class="eyebrow">INFRASTRUCTURE / HOMELAB</p><h2 id="homelab-title">Hybrid Cloud Homelab<span class="accent">.</span></h2></div>
+          <p>One K3s cluster spanning cloud and local hardware.</p>
+        </div>
+        <div class="homelab-layout">
+          <div class="homelab-copy">
+            <p>I joined a local x86-64 laptop/server as a worker to a K3s control plane running on an OCI ARM64 virtual machine. The cluster brings two processor architectures and two network environments together.</p>
+            <p>Tailscale provides private networking between the cloud and local nodes, allowing the worker to join the control plane across networks.</p>
+            <p class="homelab-consideration">A mixed-architecture cluster calls for attention to image compatibility and workload placement across ARM64 and x86-64 nodes.</p>
+            <div class="tags"><span>K3S</span><span>OCI</span><span>TAILSCALE</span><span>ARM64 + X86-64</span></div>
+          </div>
+          <figure class="homelab-diagram" aria-labelledby="homelab-diagram-title">
+            <figcaption>
+              <p class="project-type" id="homelab-diagram-title">HOMELAB / CLUSTER TOPOLOGY</p>
+              <p>A private connection across cloud and local networks.</p>
+            </figcaption>
+            <div class="homelab-topology">
+              <div class="homelab-node"><span class="node-label">Cloud · OCI</span><strong>K3s control plane</strong><span class="node-detail">ARM64 virtual machine</span></div>
+              <div class="homelab-connection"><span>Tailscale</span><small>Private networking</small></div>
+              <div class="homelab-node"><span class="node-label">Local hardware</span><strong>K3s worker</strong><span class="node-detail">x86-64 laptop/server</span></div>
+            </div>
+          </figure>
+        </div>
       </div>
     </section>
 
